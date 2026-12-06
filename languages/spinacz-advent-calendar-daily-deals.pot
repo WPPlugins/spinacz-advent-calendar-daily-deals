@@ -1,0 +1,863 @@
+# Copyright (C) 2026 Syntropic
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Spinacz Advent Calendar & Daily Deals 1.0.0\n"
+"Report-Msgid-Bugs-To: hello@syntropicsignal.ai\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Syntropic\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T17:08:02+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: spinacz-advent-calendar-daily-deals\n"
+
+#. Plugin Name of the plugin
+#: spinacz-advent-calendar-daily-deals.php
+msgid "Spinacz Advent Calendar & Daily Deals"
+msgstr ""
+
+#. Description of the plugin
+#: spinacz-advent-calendar-daily-deals.php
+msgid "A calendar of daily deals for your WooCommerce store: every day shoppers open one window and get that day's coupon code or product of the day. For Advent, the 12 days of Christmas, Black Friday week or any run of days."
+msgstr ""
+
+#. Author of the plugin
+#: spinacz-advent-calendar-daily-deals.php
+msgid "Syntropic"
+msgstr ""
+
+#. Author URI of the plugin
+#: spinacz-advent-calendar-daily-deals.php
+msgid "https://syntropicsignal.ai"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:41
+#: includes/class-syntropic-advent-admin.php:42
+#: includes/class-syntropic-advent-admin.php:216
+msgid "Advent Calendar"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:50
+msgid "Settings"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:193
+msgid "You are not allowed to change the calendar."
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:236
+msgid "Calendar saved. The day codes are up to date in WooCommerce > Coupons."
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:237
+msgid "Every day now has the same deal."
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:238
+msgid "The last day cannot come before the first, and a calendar has at most 31 days. The other changes are saved."
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:239
+msgid "The code prefix takes 2 to 12 capital letters and digits, starting with a letter. The other changes are saved."
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:240
+msgid "A discount must be a number above zero, and a percentage at most 100. Days with another value kept their deal."
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:241
+msgid "Look saved. The store shows it on the next page load."
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:242
+msgid "Look saved. Some text colors were adjusted so the text stays readable."
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:243
+msgid "The look could not be saved. Choose a look and try again."
+msgstr ""
+
+#. translators: 1: today's window number, 2: the number of windows.
+#: includes/class-syntropic-advent-admin.php:257
+#, php-format
+msgid "On: today shoppers open window %1$d of %2$d."
+msgstr ""
+
+#. translators: %s: today's coupon code.
+#: includes/class-syntropic-advent-admin.php:263
+#, php-format
+msgid "Today's code: %s."
+msgstr ""
+
+#. translators: %s: the date of the first day.
+#: includes/class-syntropic-advent-admin.php:269
+#, php-format
+msgid "Teaser: the store counts down to the first window on %s."
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:274
+msgid "Ended: the last window has passed. Set new dates for the next calendar."
+msgstr ""
+
+#. translators: 1: number of teaser days, 2: date of the first day.
+#: includes/class-syntropic-advent-admin.php:280
+#, php-format
+msgid "Scheduled: the button appears %1$d day before the first window on %2$s."
+msgid_plural "Scheduled: the button appears %1$d days before the first window on %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-syntropic-advent-admin.php:289
+msgid "Off: shoppers do not see the calendar. Turn it on below."
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:295
+msgid "opened today"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:296
+msgid "windows opened"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:297
+msgid "orders with a code"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:306
+msgid "No code"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:307
+msgid "Percent off"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:308
+msgid "Amount off"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:309
+#: includes/class-syntropic-advent-offer.php:80
+msgid "Free shipping"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:315
+#: includes/class-syntropic-advent-theme.php:387
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:179
+#: assets/js/widget.js:1038
+msgid "Calendar"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:318
+msgid "In the store"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:319
+msgid "Show the calendar to shoppers"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:322
+msgid "First day"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:326
+msgid "Last day"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:330
+msgid "Teaser days"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:334
+msgid "Code prefix"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:340
+msgid "Days"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:342
+msgid "Same deal every day"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:348
+#: includes/class-syntropic-advent-admin.php:358
+#: includes/class-syntropic-advent-admin.php:381
+msgid "Value"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:349
+msgid "Set for all days"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:356
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:323
+msgid "Day"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:357
+#: includes/class-syntropic-advent-admin.php:375
+msgid "Deal"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:360
+#: includes/class-syntropic-advent-admin.php:383
+msgid "Message"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:361
+msgid "Code"
+msgstr ""
+
+#. translators: %d: number of orders that used the code.
+#: includes/class-syntropic-advent-admin.php:391
+#, php-format
+msgid "%d order"
+msgid_plural "%d orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-syntropic-advent-admin.php:402
+msgid "Save calendar"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:420
+#: includes/class-syntropic-advent-admin.php:424
+msgid "Look"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:433
+msgid "Your own"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:438
+msgid "Title"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:442
+msgid "Reminder"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:446
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:227
+msgid "Button"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:450
+msgid "Button place"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:453
+msgid "Bottom left"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:454
+msgid "Bottom right"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:455
+msgid "No button (calendar only on its page)"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:461
+msgid "Save look"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:463
+msgid "Preview"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:477
+msgid "On a page of your store"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:480
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:481
+#: includes/class-syntropic-advent-admin.php:485
+msgid "Copy"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:484
+msgid "Link that opens it"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:499
+msgid "Pro"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:501
+msgid "A product of the day with Add to cart, and its code taking only that product off"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:502
+msgid "Your own look: colors, fonts, lights and snow, windows, button"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:503
+msgid "A minimum order for the codes"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:504
+msgid "Opens and orders for every day"
+msgstr ""
+
+#: includes/class-syntropic-advent-admin.php:506
+msgid "Get Pro"
+msgstr ""
+
+#. translators: date format of a calendar day in the days table, see https://www.php.net/manual/datetime.format.php
+#: includes/class-syntropic-advent-admin.php:515
+msgid "D, F j"
+msgstr ""
+
+#. translators: %s: the coupon code.
+#: includes/class-syntropic-advent-coupons.php:50
+#, php-format
+msgid "The code %s works only on its day of the calendar."
+msgstr ""
+
+#. translators: %s: the date of the calendar day.
+#: includes/class-syntropic-advent-coupons.php:158
+#, php-format
+msgid "Advent calendar, code of %s. Edit it in WooCommerce > Advent Calendar."
+msgstr ""
+
+#: includes/class-syntropic-advent-rest.php:72
+msgid "The request is incomplete."
+msgstr ""
+
+#: includes/class-syntropic-advent-rest.php:79
+#: includes/class-syntropic-advent-rest.php:83
+msgid "This window is not open."
+msgstr ""
+
+#: includes/class-syntropic-advent-theme.php:382
+#: assets/js/widget.js:1233
+msgid "Advent calendar"
+msgstr ""
+
+#: includes/class-syntropic-advent-theme.php:383
+#: assets/js/widget.js:1078
+msgid "Today's window is waiting"
+msgstr ""
+
+#: includes/class-syntropic-advent-theme.php:568
+msgid "Classic"
+msgstr ""
+
+#: includes/class-syntropic-advent-theme.php:569
+msgid "Winter"
+msgstr ""
+
+#: includes/class-syntropic-advent-theme.php:570
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:146
+msgid "Elegant"
+msgstr ""
+
+#: includes/class-syntropic-advent-theme.php:571
+msgid "Colorful"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:97
+msgid "Minimum order"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:116
+msgid "Product of the day"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:124
+msgid "Search for a product"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:144
+msgid "Store font"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:145
+msgid "Serif"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:147
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:161
+msgid "Rounded"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:148
+msgid "Playful"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:151
+msgid "Small"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:152
+msgid "Medium"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:153
+msgid "Large"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:156
+msgid "Twinkle"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:157
+msgid "Chase"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:158
+msgid "Steady"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:162
+msgid "Square"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:163
+msgid "Circle"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:166
+msgid "Solid"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:167
+msgid "Outline"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:168
+msgid "Ribbon"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:171
+msgid "Doors"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:172
+msgid "Flip"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:173
+msgid "Fade"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:176
+msgid "Gift"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:177
+msgid "Tree"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:178
+msgid "Star"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:182
+msgid "Pill with label"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:183
+msgid "Round"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:186
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:194
+msgid "None"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:187
+msgid "Glow"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:188
+msgid "Bounce"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:189
+msgid "Wiggle"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:192
+msgid "Today's window number"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:193
+msgid "\"1 new\""
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:198
+msgid "Colors"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:199
+msgid "Background"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:200
+msgid "Text"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:201
+msgid "Secondary text"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:202
+msgid "Accent"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:203
+msgid "Text on accent"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:204
+msgid "Trim"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:205
+msgid "Window"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:206
+msgid "Window number"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:207
+msgid "Today's window"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:208
+msgid "Today's number"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:209
+msgid "Font"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:211
+msgid "Decorations"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:212
+msgid "Lights"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:213
+msgid "Light colors"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:214
+msgid "Light size"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:215
+msgid "Lights animation"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:216
+msgid "Snow"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:217
+msgid "Snowflakes"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:218
+msgid "Snow color"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:219
+msgid "Baubles"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:220
+msgid "Stars"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:222
+msgid "Windows"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:223
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:230
+msgid "Shape"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:224
+msgid "Style"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:225
+msgid "Opening"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:228
+msgid "Icon"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:229
+msgid "Size"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:231
+msgid "Animation"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:232
+msgid "Badge"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:233
+msgid "Button color"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:234
+msgid "Button text"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:318
+msgid "Every day"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:324
+msgid "Windows opened"
+msgstr ""
+
+#: includes/pro__premium_only/class-syntropic-advent-pro.php:325
+msgid "Orders with the code"
+msgstr ""
+
+#: assets/js/admin.js:113
+#: assets/js/widget.js:1552
+msgid "Copied"
+msgstr ""
+
+#. translators: %d: whole days left, shown before the hours, minutes and seconds (04:12:09)
+#: assets/js/widget.js:389
+#, js-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: the code's day, as "December 3"
+#: assets/js/widget.js:393
+#, js-format
+msgid "The code was valid only on %s"
+msgstr ""
+
+#: assets/js/widget.js:394
+msgid "The code works today only, until 23:59"
+msgstr ""
+
+#: assets/js/widget.js:395
+msgid "on the product of the day"
+msgstr ""
+
+#. translators: %s: the smallest order, as "$50.00"
+#: assets/js/widget.js:397
+#, js-format
+msgid "for orders from %s"
+msgstr ""
+
+#. translators: %d: the window's number
+#: assets/js/widget.js:405
+#, js-format
+msgid "Window %d, today, opened"
+msgstr ""
+
+#. translators: %d: the window's number
+#: assets/js/widget.js:407
+#, js-format
+msgid "Window %d, today, ready to open"
+msgstr ""
+
+#. translators: %d: the window's number
+#: assets/js/widget.js:409
+#, js-format
+msgid "Window %d, opened"
+msgstr ""
+
+#. translators: %d: the window's number
+#: assets/js/widget.js:411
+#, js-format
+msgid "Window %d, missed"
+msgstr ""
+
+#. translators: 1: the window's number, 2: its date, as "December 9"
+#: assets/js/widget.js:414
+#, js-format
+msgid "Window %1$d, opens on %2$s"
+msgstr ""
+
+#. translators: %d: the window's number
+#: assets/js/widget.js:426
+#, js-format
+msgid "Window %d opens tomorrow."
+msgstr ""
+
+#. translators: 1: the window's number, 2: days until it opens, 3: its date, as "December 9"
+#: assets/js/widget.js:428
+#, js-format
+msgid "Window %1$d opens in %2$d day, on %3$s."
+msgid_plural "Window %1$d opens in %2$d days, on %3$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/widget.js:456
+msgid "Soon"
+msgstr ""
+
+#: assets/js/widget.js:456
+#: assets/js/widget.js:1253
+msgid "Coming soon"
+msgstr ""
+
+#: assets/js/widget.js:460
+msgid "1 new"
+msgstr ""
+
+#. translators: %d: the number of today's window, on the calendar button's small badge
+#: assets/js/widget.js:462
+#, js-format
+msgid "Day %d"
+msgstr ""
+
+#. translators: %d: the number of today's window, on the calendar button's badge
+#: assets/js/widget.js:464
+#, js-format
+msgid "Window %d today"
+msgstr ""
+
+#: assets/js/widget.js:478
+msgid "Your store"
+msgstr ""
+
+#: assets/js/widget.js:495
+msgid "Your deal of the day shows here."
+msgstr ""
+
+#: assets/js/widget.js:1083
+#: assets/js/widget.js:1236
+msgid "Close"
+msgstr ""
+
+#: assets/js/widget.js:1253
+msgid "Deal of the day"
+msgstr ""
+
+#. translators: %s: the first window's date, as "December 1"
+#: assets/js/widget.js:1258
+#, js-format
+msgid "The first window opens on %s"
+msgstr ""
+
+#. translators: 1: windows opened so far, 2: all the calendar's windows
+#: assets/js/widget.js:1268
+#, js-format
+msgid "Opened %1$d of %2$d"
+msgstr ""
+
+#. translators: %s: the countdown to the next window, as 05:12:09
+#: assets/js/widget.js:1275
+#, js-format
+msgid "Next in %s"
+msgstr ""
+
+#: assets/js/widget.js:1301
+msgid "Today"
+msgstr ""
+
+#: assets/js/widget.js:1306
+msgid "Missed"
+msgstr ""
+
+#. translators: %d: the window's number
+#: assets/js/widget.js:1308
+#, js-format
+msgid "Window %d passed unopened."
+msgstr ""
+
+#: assets/js/widget.js:1340
+msgid "Couldn't open the window. Please try again."
+msgstr ""
+
+#. translators: 1: the window's number, 2: its date, as "December 7"
+#: assets/js/widget.js:1370
+#, js-format
+msgid "Window %1$d · %2$s"
+msgstr ""
+
+#: assets/js/widget.js:1382
+msgid "Code expired"
+msgstr ""
+
+#: assets/js/widget.js:1384
+#: assets/js/widget.js:1554
+msgid "Copy code"
+msgstr ""
+
+#: assets/js/widget.js:1404
+msgid "This window had no deal."
+msgstr ""
+
+#: assets/js/widget.js:1404
+msgid "No deal today. Check back tomorrow."
+msgstr ""
+
+#. translators: %s: the countdown to the next window, as 05:12:09
+#: assets/js/widget.js:1409
+#, js-format
+msgid "Next window in %s"
+msgstr ""
+
+#: assets/js/widget.js:1411
+msgid "All windows"
+msgstr ""
+
+#: assets/js/widget.js:1436
+msgid "Go to cart"
+msgstr ""
+
+#: assets/js/widget.js:1448
+msgid "Apply code"
+msgstr ""
+
+#: assets/js/widget.js:1456
+msgid "Applying…"
+msgstr ""
+
+#: assets/js/widget.js:1460
+msgid "Couldn't apply the code."
+msgstr ""
+
+#: assets/js/widget.js:1463
+msgid "Code applied"
+msgstr ""
+
+#: assets/js/widget.js:1494
+msgid "Add to cart"
+msgstr ""
+
+#: assets/js/widget.js:1498
+msgid "View product"
+msgstr ""
+
+#: assets/js/widget.js:1511
+msgid "Adding…"
+msgstr ""
+
+#: assets/js/widget.js:1515
+msgid "Couldn't add it to the cart."
+msgstr ""
+
+#: assets/js/widget.js:1518
+msgid "Added to cart"
+msgstr ""

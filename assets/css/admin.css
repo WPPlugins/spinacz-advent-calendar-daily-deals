@@ -1,0 +1,135 @@
+.syntropic-advent-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 4px 24px 16px;
+	margin: 16px 0;
+	max-width: 1180px;
+}
+.syntropic-advent-card h2 {
+	margin-top: 20px;
+}
+.syntropic-advent-status {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 16px 24px;
+}
+.syntropic-advent-phase {
+	margin: 0;
+	font-size: 14px;
+	font-weight: 600;
+}
+.syntropic-advent-numbers {
+	display: flex;
+	gap: 32px;
+}
+.syntropic-advent-numbers div {
+	display: flex;
+	flex-direction: column;
+}
+.syntropic-advent-numbers strong {
+	font-size: 24px;
+	line-height: 1.2;
+}
+.syntropic-advent-numbers span {
+	color: #50575e;
+}
+.syntropic-advent-fill {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 12px;
+}
+.syntropic-advent-days td {
+	vertical-align: middle;
+}
+.syntropic-advent-days-wrap {
+	overflow-x: auto;
+}
+.syntropic-advent-days .regular-text {
+	width: 100%;
+	min-width: 160px;
+}
+.syntropic-advent select {
+	min-width: 9em;
+	padding-right: 28px;
+}
+.syntropic-advent-day-today td {
+	box-shadow: inset 0 0 0 9999px rgba(34, 113, 177, .06);
+}
+.syntropic-advent-days td:nth-child(2) {
+	white-space: nowrap;
+}
+.syntropic-advent-day-past td:nth-child(-n + 2) {
+	color: #787c82;
+}
+.syntropic-advent-code code {
+	white-space: nowrap;
+}
+.syntropic-advent-uses {
+	display: block;
+	color: #50575e;
+	font-size: 12px;
+}
+.syntropic-advent-look-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 560px);
+	gap: 24px;
+}
+@media (max-width: 1100px) {
+	.syntropic-advent-look-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+.syntropic-advent-skins {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 8px 0 4px;
+}
+.syntropic-advent-skin {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 12px;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	cursor: pointer;
+}
+.syntropic-advent-skin:has(input:checked) {
+	border-color: #1d2327;
+	box-shadow: 0 0 0 1px #1d2327;
+}
+.syntropic-advent-swatch {
+	width: 28px;
+	height: 18px;
+	border-radius: 4px;
+	background: linear-gradient(90deg, var(--skin-surface) 0 34%, var(--skin-accent) 34% 67%, var(--skin-gold) 67%);
+	border: 1px solid rgba(0, 0, 0, .15);
+}
+.syntropic-advent-preview {
+	position: relative;
+	padding: 16px;
+	border-radius: 8px;
+	background: #f0f0f1;
+}
+.syntropic-advent-preview-sheet {
+	position: relative;
+	min-height: 420px;
+}
+.syntropic-advent-preview-page {
+	position: relative;
+	height: 190px;
+	margin-top: 12px;
+	border-radius: 6px;
+	background: #fff;
+	overflow: hidden;
+}
+.syntropic-advent-pro ul {
+	list-style: disc;
+	padding-left: 20px;
+}
